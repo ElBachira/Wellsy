@@ -35,7 +35,7 @@ const BOT = {
   rating: [["🎭", "Drama", 5], ["🥀", "Angst", 5], ["🚩", "Red Flags", 3], ["🌶️", "Spicy", 4], ["✨", "Fantasía", 0], ["💌", "Amor", 5]],
   plats: [
     ["SillyTavern", "fa-beer-mug-empty", "https://drive.google.com/file/d/1lnYyTPn1fYe2fMf08eV1IETzO7apmfl1/view?usp=drivesdk"],
-    ["Janitor", "fa-robot", "https://janitorai.com/characters/4d76dcd0-c872-46d1-bd2b-894d417978d6_character-winsley"],
+    ["Janitor", "fa-robot", "https://janitorai.com/characters/87e20663-a0e3-4999-8e08-f50be82007f5_character-wellsy"],
     ["Caveduck", "fa-dungeon", "https://caveduck.io/es/share/characters/382473df-0fbb-465e-b0ab-e14a77f693c9?_share_hash="]
   ],
   tags: ["Matrimonio Arreglado", "Chantaje", "¿Tragedia?"],
