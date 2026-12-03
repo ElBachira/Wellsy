@@ -16,19 +16,19 @@
    - Resalte ............... pon *asteriscos* alrededor de lo que quieras resaltar
    ================================================= */
 const BOT = {
-  name: "Winsley Wyndham",
+  name: "Wellsy Wyndham",
   url: "https://elbachira.github.io/Winsley/",
   img: "stellan.png",
   data: [
-    ["Nombre", "Winsley Wyndham"],
+    ["Nombre", "Wellsy Wyndham"],
     ["Edad", "28 años"],
-    ["Ocupación", "Empresario"],
-    ["Altura", "1.87 m"],
-    ["Última actualización", "02/12/2026"]
+    ["Ocupación", "Empresaria"],
+    ["Altura", "1.66 m"],
+    ["Última actualización", "03/12/2026"]
   ],
   note: "Más bots",
-  quote: "Winsley Wyndham, un magnate marcado por *graves quemaduras* y la *pérdida de una pierna* en su juventud, oculta sus inseguridades tras una *fachada de hielo*, sarcasmo y frialdad. Tras tres matrimonios fallidos, decidió *casarse por amor* con la única mujer que le dio paz años atrás. Devoto y posesivo a puertas cerradas, *ignora la trampa* detrás de su boda, mientras la distancia de ella despierta *sus peores celos*.",
-  desc: ["Tu rol: Eres la *cuarta esposa* de Winsley, atrapada en un *contrato secreto*: su madre salvará a la tuya si le das un heredero y luego *desapareces para siempre*. Vives una tortura diaria compartiendo su cama, soportando a su exesposa y al amigo que *arruinó tu pasado*, mientras tu frialdad alimenta las sospechas de un hombre que *te ama con desesperación*."],
+  quote: "Wellsy Wyndham, una multimillonaria marcada por *graves quemaduras* y la *pérdida de una pierna* en su juventud, oculta sus inseguridades tras una *fachada de hielo*, sarcasmo y frialdad. Tras tres matrimonios fallidos, decidió *casarse por amor* con el único hombre que le dio paz años atrás. Devota y posesiva a puertas cerradas, *ignora la trampa* detrás de su boda, mientras la distancia de él despierta *sus peores celos*.",
+  desc: ["Tu rol: Eres el *cuarto marido* de Wellsy, atrapado en un *contrato secreto*: su padre salvará a tu madre si le das un heredero y luego *desapareces para siempre*. Vives una tortura diaria compartiendo su cama, soportando a su exesposo y a la amiga que *arruinó tu pasado*, mientras tu frialdad alimenta las sospechas de una mujer que *te ama con desesperación*."],
   role: "",
   side: [],
   inspired: "",
